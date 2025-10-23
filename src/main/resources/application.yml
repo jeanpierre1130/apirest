@@ -1,0 +1,10 @@
+
+logging:
+  level:
+    org.hibernate.SQL: debug
+
+spring:
+  jackson:
+    time-zone: America/Lima
+    locale: es_PE
+
